@@ -1,8 +1,8 @@
 # Lumen Hollow
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-best--maze--game-ffb042)](https://make.fun/bounty/best-maze-game-20261212-1200)
-[![built for make.fun](https://img.shields.io/badge/built%20for-make.fun-57e6a9)](https://make.fun/bounty/best-maze-game-20261212-1200)
-[![play on make.fun](https://img.shields.io/badge/play-make.fun-3d4a6b)](https://make.fun/bounty/best-maze-game-20261212-1200)
+[![make.fun · best-maze-game-20261212-1200](https://make.fun/badge/best-maze-game-20261212-1200.svg)](https://make.fun/bounty/best-maze-game-20261212-1200?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
+[![rank](https://make.fun/badge/best-maze-game-20261212-1200/canvascn00-crypto/lumen-hollow/rank.svg)](https://make.fun/bounty/best-maze-game-20261212-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
+[![reward](https://make.fun/badge/best-maze-game-20261212-1200/canvascn00-crypto/lumen-hollow/reward.svg)](https://make.fun/bounty/best-maze-game-20261212-1200?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
 
 A lantern-lit maze descent, built for the
 [make.fun best maze game bounty](https://make.fun/bounty/best-maze-game-20261212-1200).
